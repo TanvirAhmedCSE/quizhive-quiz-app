@@ -28,11 +28,11 @@ A beautifully crafted, feature-rich Flutter quiz app powered by the **Open Trivi
   </tr>
   <tr>
     <td align="center"><img src="app screenshots/4.jpg" width="220"/></td>
+    <td align="center"><img src="app screenshots/4a.jpg" width="220"/></td>
     <td align="center"><img src="app screenshots/5.jpg" width="220"/></td>
-    <td align="center"><img src="app screenshots/6.jpg" width="220"/></td>
   </tr>
   <tr>
-    <td align="center"><img src="app screenshots/7.jpg" width="220"/></td>
+    <td align="center"><img src="app screenshots/6.jpg" width="220"/></td>
     <td align="center"><img src="app screenshots/8.jpg" width="220"/></td>
     <td align="center"><img src="app screenshots/9.jpg" width="220"/><br/><sub><b>See Result: Answer Revealed</b></sub></td>
   </tr>
