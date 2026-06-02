@@ -462,6 +462,7 @@ class _SetupProfileScreenState extends State<SetupProfileScreen> {
       context: context,
       backgroundColor: Colors.white,
       isScrollControlled: true,
+      showDragHandle: true,
       shape: const RoundedRectangleBorder(
         borderRadius: BorderRadius.vertical(top: Radius.circular(20)),
       ),
@@ -471,7 +472,7 @@ class _SetupProfileScreenState extends State<SetupProfileScreen> {
         maxChildSize: 0.85,
         expand: false,
         builder: (_, scrollController) => Padding(
-          padding: const EdgeInsets.all(20),
+          padding: const EdgeInsets.fromLTRB(20, 0, 20, 20),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
