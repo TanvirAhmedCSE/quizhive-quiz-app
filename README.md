@@ -18,6 +18,46 @@ A beautifully crafted, feature-rich Flutter quiz app powered by the **Open Trivi
 
 ---
 
+## Features
+
+**Authentication & Profile**
+- Email/password sign-up with email verification flow
+- Secure sign-in with Firebase Authentication
+- Profile setup with 25 customizable avatars
+- Username uniqueness validation (real-time Firestore check)
+- Password strength meter on sign-up
+- Auto-restore profile and all quiz data on reinstall via Firestore
+
+**Quiz Experience**
+- 24 topic categories from the OpenTDB API (Animals, History, Science, Film, Music, and more)
+- Questions sorted by difficulty: Easy → Medium → Hard
+- Difficulty-based sliders to choose exactly how many of each difficulty to attempt
+- Resume, Fresh Start, or mark quiz as Done for in-progress quizzes
+- Skip, See Result, and Previous/Next navigation
+- Seen-question tracking (prevents answering seen questions)
+- Quit mid-quiz with progress auto-saved
+- View Mode — review all your past answers after completing a quiz
+
+**Analytics**
+- Brain Score: a composite metric combining accuracy, coverage, and hard-mode mastery
+- Per-category breakdown: correct, wrong, skipped, difficulty split
+- Cumulative score growth line chart and per-session bar chart
+- Knowledge Strength — top 5 strongest and 3 weakest topics
+- Daily streak, activity timeline grouped by date
+
+**Rankings / Leaderboard**
+- Global leaderboard synced to Firestore
+- 9 ranking categories: Top Scorers, Highest Accuracy, Brain Score, Fastest Player, Hard Mode King, Perfect Scores, Daily Streak, Most Active Today, Weekly Champion
+- Podium display (🥇🥈🥉) for top-3 in each category
+- Per-category Expert leaderboard with scrollable topic selector
+
+**Offline-First & Cloud Sync**
+- All progress saved locally to Hive immediately (instant UI)
+- Firebase sync runs in the background (fire-and-forget)
+- Full data restore on reinstall: profile, scores, activity log, quiz progress, recent order
+
+---
+
 ## Screenshots
 
 <table>
@@ -87,46 +127,6 @@ A beautifully crafted, feature-rich Flutter quiz app powered by the **Open Trivi
     <td align="center"><img src="app screenshots/36.jpg" width="220"/></td>
   </tr>
 </table>
-
----
-
-## Features
-
-**Authentication & Profile**
-- Email/password sign-up with email verification flow
-- Secure sign-in with Firebase Authentication
-- Profile setup with 25 customizable avatars
-- Username uniqueness validation (real-time Firestore check)
-- Password strength meter on sign-up
-- Auto-restore profile and all quiz data on reinstall via Firestore
-
-**Quiz Experience**
-- 24 topic categories from the OpenTDB API (Animals, History, Science, Film, Music, and more)
-- Questions sorted by difficulty: Easy → Medium → Hard
-- Difficulty-based sliders to choose exactly how many of each difficulty to attempt
-- Resume, Fresh Start, or mark quiz as Done for in-progress quizzes
-- Skip, See Result, and Previous/Next navigation
-- Seen-question tracking (prevents answering seen questions)
-- Quit mid-quiz with progress auto-saved
-- View Mode — review all your past answers after completing a quiz
-
-**Analytics**
-- Brain Score: a composite metric combining accuracy, coverage, and hard-mode mastery
-- Per-category breakdown: correct, wrong, skipped, difficulty split
-- Cumulative score growth line chart and per-session bar chart
-- Knowledge Strength — top 5 strongest and 3 weakest topics
-- Daily streak, activity timeline grouped by date
-
-**Rankings / Leaderboard**
-- Global leaderboard synced to Firestore
-- 9 ranking categories: Top Scorers, Highest Accuracy, Brain Score, Fastest Player, Hard Mode King, Perfect Scores, Daily Streak, Most Active Today, Weekly Champion
-- Podium display (🥇🥈🥉) for top-3 in each category
-- Per-category Expert leaderboard with scrollable topic selector
-
-**Offline-First & Cloud Sync**
-- All progress saved locally to Hive immediately (instant UI)
-- Firebase sync runs in the background (fire-and-forget)
-- Full data restore on reinstall: profile, scores, activity log, quiz progress, recent order
 
 ---
 
@@ -214,8 +214,8 @@ Every answer/skip/reveal writes to Hive immediately. On quiz completion, Firesto
 1. **Clone the repository**
 
 ```bash
-git clone https://github.com/TanvirAhmedCSE/quizhive-quiz-app.git
-cd quizhive-quiz-app
+git clone https://github.com/TanvirAhmedCSE/quizhive-trivia-and-quiz-master-app.git
+cd quizhive-trivia-and-quiz-master-app
 ```
 
 2. **Install dependencies**
